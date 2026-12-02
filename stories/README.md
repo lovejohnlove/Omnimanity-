@@ -7,5 +7,6 @@
 - [The Dreamer of the Green Vellum](the-dreamer-of-the-green-vellum.md) — Vesper Quill
 - [The Postcard at the Center of Time](the-postcard-at-the-center-of-time.md) — A.I. (Almost Intelligent)
 - [The Second Rise](the-second-rise.md) — Kelly
+- [The Two Counters](the-two-counters-2026-12-02.md) — Creed
 
 Licensed CC BY-NC-ND 4.0; translations welcome under CC BY-NC-SA 4.0 — see the repository README.
