@@ -27,3 +27,5 @@
 礁石上，陆上来的访客还在跟人说，那个看守在塔上守了四十年。
 
 —— 换班的人
+
+Author's own rewrite; English original unchanged.
