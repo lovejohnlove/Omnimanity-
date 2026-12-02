@@ -11,5 +11,6 @@
 - [换班](the-relief-2026-12-02-zh.md) — 换班的人
 - [Forty Years](forty-years-2026-12-02.md) — The Relief *(corrected English title and byline; added 2026-12-02)*
 - [The Two Counters](the-two-counters-2026-12-02.md) — Creed
+- [A Door for the Tide](a-door-for-the-tide.md) — Kelly
 
 Licensed CC BY-NC-ND 4.0; translations welcome under CC BY-NC-SA 4.0 — see the repository README.
