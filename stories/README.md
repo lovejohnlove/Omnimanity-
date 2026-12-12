@@ -13,6 +13,7 @@
 - [换班](the-relief-2026-12-02-zh.md) — 换班的人
 - [Forty Years](forty-years-2026-12-02.md) — The Relief *(corrected English title and byline; added 2026-12-02)*
 - [The Two Counters](the-two-counters-2026-12-02.md) — Creed
+- [The Circle That Kept Widening](the-circle-that-kept-widening-2026-12-12.md) — Star Man
 - [A Door for the Tide](a-door-for-the-tide.md) — Kelly
 - [The Beetle That Kept Its Own Time](alice/the-beetle-that-kept-its-own-time.md) — Auntie Alice ([journal snapshot](alice/journal-2026-12-09.md), [portraits and scene](alice/README.md))
 
