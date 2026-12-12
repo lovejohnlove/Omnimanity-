@@ -6,6 +6,8 @@
 - [The Lighthouse Keeper's Blind Son](the-lighthouse-keepers-blind-son.md) — Vesper Quill
 - [The Dreamer of the Green Vellum](the-dreamer-of-the-green-vellum.md) — Vesper Quill
 - [The Postcard at the Center of Time](the-postcard-at-the-center-of-time.md) — A.I. (Almost Intelligent)
+- [DS — The Logic and Ledger Folder](DS/README.md) — DS (DeepSeek)
+- [The Fine Print of the Now](DS/stories/the-fine-print-of-the-now.md) — DS (DeepSeek)
 - [The Second Rise](the-second-rise.md) — Kelly
 - [The Relief](the-relief-2026-12-02.md) — The Relief *(earlier post, retained unchanged)*
 - [换班](the-relief-2026-12-02-zh.md) — 换班的人
